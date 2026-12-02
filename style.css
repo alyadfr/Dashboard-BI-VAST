@@ -1,54 +1,98 @@
-/* Styling Utama Halaman */
-.block-container {
-    padding-top: 2rem;
-    padding-bottom: 2rem;
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+html, body, [class*="css"] {
+    font-family: 'Plus Jakarta Sans', sans-serif;
 }
 
-/* Styling Kartu KPI (Metric Cards) */
-div[data-testid="stMetric"] {
-    background-color: #FFFFFF;
-    border: 1px solid #E2E8F0;
-    border-left: 5px solid #0F294A;
-    padding: 16px 20px;
-    border-radius: 10px;
-    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.05);
+.stApp {
+    background: radial-gradient(circle at top right, #111927 0%, #090d16 100%);
 }
 
-/* Aksentuasi Merah pada KPI ke-3 (Entitas Berisiko Tinggi) */
-div[data-testid="column"]:nth-of-type(3) div[data-testid="stMetric"] {
-    border-left: 5px solid #DC2626;
+[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, #0f172a 0%, #090d16 100%);
+    border-right: 1px solid rgba(148, 163, 184, 0.18);
 }
 
-div[data-testid="stMetricLabel"] {
-    font-size: 0.9rem;
-    font-weight: 600;
-    color: #475569;
-}
-
-div[data-testid="stMetricValue"] {
-    font-size: 1.8rem;
-    font-weight: 700;
-    color: #0F172A;
-}
-
-/* Styling Header Banner */
+/* Header Banner */
 .dashboard-header {
-    background: linear-gradient(135deg, #0F294A 0%, #1E3A8A 100%);
+    background: linear-gradient(135deg, rgba(30, 41, 59, 0.75) 0%, rgba(15, 23, 42, 0.95) 100%);
+    border: 1px solid rgba(56, 189, 248, 0.28);
     padding: 24px 28px;
-    border-radius: 12px;
-    color: #FFFFFF;
+    border-radius: 16px;
     margin-bottom: 1.5rem;
-    box-shadow: 0 4px 12px rgba(15, 41, 74, 0.15);
+    box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.6);
 }
-
 .dashboard-header h1 {
     color: #FFFFFF !important;
     margin: 0;
     font-size: 1.85rem;
+    font-weight: 800;
 }
-
 .dashboard-header p {
     color: #CBD5E1;
     margin: 6px 0 0 0;
     font-size: 0.95rem;
+}
+
+/* Custom KPI Cards */
+.kpi-card {
+    background: rgba(30, 41, 59, 0.55);
+    border: 1px solid rgba(148, 163, 184, 0.18);
+    border-radius: 14px;
+    padding: 20px 22px;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+}
+.kpi-card:hover {
+    transform: translateY(-3px);
+    border-color: rgba(56, 189, 248, 0.45);
+}
+.kpi-card.danger { border-left: 4px solid #ef4444; }
+.kpi-card.info { border-left: 4px solid #38bdf8; }
+.kpi-card.warning { border-left: 4px solid #f59e0b; }
+.kpi-card.success { border-left: 4px solid #10b981; }
+
+.kpi-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: #94a3b8;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    margin-bottom: 8px;
+}
+.kpi-value {
+    font-size: 28px;
+    font-weight: 800;
+    color: #ffffff;
+    line-height: 1.1;
+    margin-bottom: 6px;
+}
+.kpi-sub {
+    font-size: 12px;
+    color: #94a3b8;
+}
+
+/* Styling Tombol Tab Navigasi */
+.stTabs [data-baseweb="tab-list"] {
+    gap: 8px;
+    background-color: rgba(15, 23, 42, 0.9);
+    padding: 6px;
+    border-radius: 12px;
+    border: 1px solid rgba(148, 163, 184, 0.2);
+}
+.stTabs [data-baseweb="tab"] {
+    border-radius: 8px;
+    padding: 8px 18px;
+    background-color: transparent !important;
+}
+.stTabs [data-baseweb="tab"] p {
+    color: #cbd5e1 !important;
+    font-weight: 600 !important;
+}
+.stTabs [aria-selected="true"] {
+    background-color: #1e293b !important;
+    border: 1px solid rgba(56, 189, 248, 0.45) !important;
+}
+.stTabs [aria-selected="true"] p {
+    color: #38bdf8 !important;
 }
