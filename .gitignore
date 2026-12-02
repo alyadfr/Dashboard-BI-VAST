@@ -1,0 +1,9 @@
+# File sementara hasil render grafik Pyvis
+lib/
+*.html
+
+# Cache Python & sistem
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
