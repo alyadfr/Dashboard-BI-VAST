@@ -1,0 +1,54 @@
+/* Styling Utama Halaman */
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+}
+
+/* Styling Kartu KPI (Metric Cards) */
+div[data-testid="stMetric"] {
+    background-color: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-left: 5px solid #0F294A;
+    padding: 16px 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.05);
+}
+
+/* Aksentuasi Merah pada KPI ke-3 (Entitas Berisiko Tinggi) */
+div[data-testid="column"]:nth-of-type(3) div[data-testid="stMetric"] {
+    border-left: 5px solid #DC2626;
+}
+
+div[data-testid="stMetricLabel"] {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #475569;
+}
+
+div[data-testid="stMetricValue"] {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #0F172A;
+}
+
+/* Styling Header Banner */
+.dashboard-header {
+    background: linear-gradient(135deg, #0F294A 0%, #1E3A8A 100%);
+    padding: 24px 28px;
+    border-radius: 12px;
+    color: #FFFFFF;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 4px 12px rgba(15, 41, 74, 0.15);
+}
+
+.dashboard-header h1 {
+    color: #FFFFFF !important;
+    margin: 0;
+    font-size: 1.85rem;
+}
+
+.dashboard-header p {
+    color: #CBD5E1;
+    margin: 6px 0 0 0;
+    font-size: 0.95rem;
+}
